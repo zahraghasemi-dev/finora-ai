@@ -1,0 +1,13 @@
+date,merchant,amount,category
+2026-11-01,REWE,45.50,Groceries
+2026-11-02,Netflix,14.99,Entertainment
+2026-11-03,Shell,65.00,Transport
+2026-11-04,EDEKA,32.80,Groceries
+2026-11-05,Spotify,11.99,Entertainment
+2026-11-06,Aral,55.00,Transport
+2026-11-07,Lidl,28.40,Groceries
+2026-11-08,Amazon,49.99,Shopping
+2026-11-09,Zara,89.90,Shopping
+2026-11-10,ALDI,38.50,Groceries
+2026-11-11,Cinema,15.00,Entertainment
+2026-11-12,HVV,29.00,Transport
